@@ -1,6 +1,9 @@
-# Ayman Wadi
-
-Security engineer focused on SIEM architecture and detection engineering.
+```text
+zvckster@github:~$ cat profile.txt
+Ayman Wadi
+Security engineer focused on SIEM architecture
+and detection engineering.
+```
 
 [Portfolio](https://aymanwadi.me) · [LinkedIn](https://www.linkedin.com/in/ayman-wadi/)
 

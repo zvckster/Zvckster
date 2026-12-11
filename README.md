@@ -1,7 +1,7 @@
-<h3 align="center">Ayman Wadi</h3>
+<h3 align="center">Ayman Wadi 🔱</h3>
 
 <p align="center">
-  Security engineer focused on SIEM architecture and detection engineering.
+  Grrr!
 </p>
 
 <p align="center">

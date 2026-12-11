@@ -16,7 +16,7 @@ SIEM Engineering · Detection Engineering · Malware Analysis · Reverse Enginee
 ## Timeline
 
 - **2020** · Reached Platinum playing Twitch ADC in League of Legends
-- **2021** · Reached the top 3% on [TryHackMe](https://aymanwadi.me/)
+- **2021** · Reached the top 3% on [TryHackMe](https://tryhackme.com/p/Zvck)
 - **2023** · Became president of [TelNet Club](https://mq.linkedin.com/in/ayman-wadi)
 - **2024** · Earned two [Cisco Networking Academy course credentials](https://mq.linkedin.com/in/ayman-wadi)
 - **2025** · Earned a [state engineering degree](https://aymanwadi.me/) in telecommunications and network systems at ENSA Tangier

@@ -1,7 +1,7 @@
 <h3 align="center">Ayman Wadi 🔱</h3>
 
 <p align="center">
-  Grrr!
+  Security engineer in Casablanca. I build SIEM pipelines that turn raw logs into detections, drawing on a background in malware analysis and reverse engineering.
 </p>
 
 <p align="center">

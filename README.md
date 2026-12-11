@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14151f,50:333643,100:777a8e&height=190&section=header&text=Ayman%20Wadi&fontSize=52&fontColor=ecedef&fontAlignY=36&animation=fadeIn&desc=Cybersecurity%20Engineer%20%C2%B7%20Future%20Security%20Architect&descSize=16&descAlignY=58" width="100%" alt="Ayman Wadi"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14151f,50:333643,100:777a8e&height=190&section=header&text=Ayman%20Wadi&fontSize=52&fontColor=ecedef&fontAlignY=36&animation=fadeIn&desc=SIEM%20Architecture%20%C2%B7%20Detection%20Engineering&descSize=16&descAlignY=58" width="100%" alt="Ayman Wadi"/>
 
 <div align="center">
 
@@ -7,6 +7,8 @@
 <a href="https://www.reddit.com/user/Zvckster/"><img src="https://img.shields.io/badge/Reddit-Zvckster-4c4d5a?style=for-the-badge&logo=reddit&logoColor=ecedef" alt="Reddit"/></a>
 
 </div>
+
+**Security engineer focused on SIEM architecture and detection engineering.**
 
 ### About
 
@@ -22,8 +24,10 @@ I design the technical foundations that make security operations effective and r
 
 ### Featured work
 
-- [**CVE-2025-63353**](https://github.com/Zvckster/CVE-2025-63353) · Multi-language PoC and documentation for a critical predictable Wi-Fi PSK in FiberHome GPON devices
-- **Decoder Studio** *(in progress)* · Generates Wazuh decoders and rules from sample logs and verifies them before deployment
+- [**Decoder Studio**](https://github.com/zvckster/decoder-studio) · Generate and test Wazuh decoders and companion rules from sample logs. [Try it in your browser](https://decoders.zvckster.com/).
+- [**Wazuh contribution**](https://github.com/wazuh/wazuh/pull/41503) · Open upstream pull request to add configurable Zstandard compression for alerts and archives.
+- [**CVE-2025-63353**](https://github.com/zvckster/CVE-2025-63353) · Published research and technical documentation on a predictable default Wi-Fi password in FiberHome GPON devices.
+- [**Pharos**](https://github.com/zvckster/pharos) · A self-hosted tool that tracks stable software releases and filters out container rebuild noise.
 
 ### Toolbox
 

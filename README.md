@@ -9,9 +9,10 @@
   <a href="https://aymanwadi.me/"><img alt="Website" src="https://img.shields.io/badge/Website-24292F?style=flat-square"></a>
 </p>
 
-## Selected work
+## Skills & capabilities
 
-- [Decoder Studio](https://github.com/zvckster/decoder-studio) — Build and test Wazuh decoders from sample logs. [Live demo](https://decoders.zvckster.com/)
-- [Wazuh PR #41503](https://github.com/wazuh/wazuh/pull/41503) — Configurable Zstandard compression for alerts and archives.
-- [CVE-2025-63353](https://github.com/zvckster/CVE-2025-63353) — Research on predictable default Wi-Fi passwords in FiberHome devices.
-- [Pharos](https://github.com/zvckster/pharos) — Release monitoring for self-hosted software.
+- **SIEM engineering** — Design log pipelines for collection, parsing, normalization, and enrichment. Build integrations and decoders for Splunk and Wazuh.
+- **Detection engineering** — Write and test detection rules, correlate events across sources, and map detections to MITRE ATT&CK.
+- **Malware analysis** — Analyze samples statically and in sandboxes, extract indicators, and turn findings into detections.
+- **Reverse engineering** — Examine firmware on routers, cameras, and switches, document security weaknesses, and propose fixes.
+- **Threat hunting and response** — Investigate phishing campaigns, trace related infrastructure, and automate alert enrichment and containment with SOAR playbooks.

@@ -1,11 +1,13 @@
-```text
-zvckster@github:~$ cat profile.txt
-Ayman Wadi
-Security engineer focused on SIEM architecture
-and detection engineering.
-```
+<h3 align="center">Ayman Wadi</h3>
 
-[Portfolio](https://aymanwadi.me) · [LinkedIn](https://www.linkedin.com/in/ayman-wadi/)
+<p align="center">
+  Security engineer focused on SIEM architecture and detection engineering.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayman-wadi/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
+  <a href="https://aymanwadi.me/"><img alt="Website" src="https://img.shields.io/badge/Website-24292F?style=flat-square"></a>
+</p>
 
 ## Selected work
 

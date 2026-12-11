@@ -9,10 +9,15 @@
   <a href="https://aymanwadi.me/"><img alt="Website" src="https://img.shields.io/badge/Website-24292F?style=flat-square"></a>
 </p>
 
-## Skills & capabilities
+## Capabilities
 
-- **SIEM engineering** — Design log pipelines for collection, parsing, normalization, and enrichment. Build integrations and decoders for Splunk and Wazuh.
-- **Detection engineering** — Write and test detection rules, correlate events across sources, and map detections to MITRE ATT&CK.
-- **Malware analysis** — Analyze samples statically and in sandboxes, extract indicators, and turn findings into detections.
-- **Reverse engineering** — Examine firmware on routers, cameras, and switches, document security weaknesses, and propose fixes.
-- **Threat hunting and response** — Investigate phishing campaigns, trace related infrastructure, and automate alert enrichment and containment with SOAR playbooks.
+SIEM Engineering · Detection Engineering · Malware Analysis · Reverse Engineering · Threat Hunting & Response
+
+## Timeline
+
+- **2020** · Reached Platinum playing Twitch ADC in League of Legends
+- **2021** · Reached the top 3% on [TryHackMe](https://aymanwadi.me/)
+- **2023** · Became president of [TelNet Club](https://mq.linkedin.com/in/ayman-wadi)
+- **2024** · Earned two [Cisco Networking Academy course credentials](https://mq.linkedin.com/in/ayman-wadi)
+- **2025** · Earned a [state engineering degree](https://aymanwadi.me/) in telecommunications and network systems at ENSA Tangier
+- **2026** · Named a [Wazuh Ambassador](https://wazuh.com/ambassadors/ayman-wadi/) and released [Decoder Studio](https://github.com/zvckster/decoder-studio)
